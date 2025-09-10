@@ -1,0 +1,3 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AI Resume Tracker</title></head><body><h3>Applications</h3>
+<form method="post" action="/add_app"><input name=company placeholder="Company"><input name=role placeholder="Role"><select name=status><option>Applied</option><option>Interview</option><option>Offer</option></select><button>Add</button></form>
+<ul>{% for a in apps %}<li>{{a[1]}} - {{a[2]}} ({{a[3]}})</li>{% endfor %}</ul><a href="/optimize">Optimize Resume</a></body></html>
